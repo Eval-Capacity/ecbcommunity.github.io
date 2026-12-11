@@ -20,6 +20,8 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `js/app.js` | Mobile menu and collection filters (an entry can carry several topics, separated by `|` in `data-type`) |
 | `data/literature.json` | Academic Literature entries (edit this, then run the build script) |
 | `scripts/build_literature.py` | Writes the literature entries into `literature.html` |
+| `data/toolkits.json` | Toolkits & Guides entries (edit this, then run the build script) |
+| `scripts/build_toolkits.py` | Writes the toolkit entries into `toolkits.html` |
 | `images/` | Brand mark and page illustrations |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
@@ -28,3 +30,7 @@ The site is a working draft. Several sections still hold placeholder entries awa
 ## Adding academic literature
 
 Add an entry to `data/literature.json`, then run `python3 scripts/build_literature.py` from the repository root and commit both files. Entries are sorted by year (newest first), then by first author. Topics must match the filter buttons on `literature.html`.
+
+## Adding toolkits and guides
+
+Add an entry to `data/toolkits.json`, then run `python3 scripts/build_toolkits.py` from the repository root and commit both files. The `kind` field must match one of the filter buttons on `toolkits.html`.
