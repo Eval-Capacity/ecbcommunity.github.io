@@ -27,8 +27,23 @@ def authors_apa(names):
     return ", ".join(names[:19]) + ", … " + names[-1]
 
 
+def editors_apa(names):
+    """Editors are given as "K. E. Newcomer" (initials first), APA style."""
+    if len(names) == 1:
+        return f"{names[0]} (Ed.)"
+    if len(names) == 2:
+        return f"{names[0]} & {names[1]} (Eds.)"
+    return ", ".join(names[:-1]) + f", & {names[-1]} (Eds.)"
+
+
 def citation(e):
     e = {k: html.escape(str(v)) if isinstance(v, (str, int)) else v for k, v in e.items()}
+    if e.get("type") == "Book chapter":
+        parts = (f'{html.escape(authors_apa(e["authors"]))} ({e["year"]}). In '
+                 f'{html.escape(editors_apa(e["editors"]))}, <em>{e["source"]}</em>')
+        if e.get("pages"):
+            parts += f' (pp. <span class="nw">{e["pages"]}</span>)'
+        return parts + (f'. {e["publisher"]}.' if e.get("publisher") else ".")
     parts = f'{html.escape(authors_apa(e["authors"]))} ({e["year"]}). <em>{e["source"]}</em>'
     if e.get("volume"):
         parts += f', <em>{e["volume"]}</em>'
@@ -49,8 +64,9 @@ def entry(e):
     if link:
         label = html.escape(f'Read “{e["title"]}” (opens in a new tab)', quote=True)
         button = (f'<a class="button visit" href="{html.escape(link, quote=True)}" target="_blank" '
-                  f'rel="noopener" aria-label="{label}">Read article <span aria-hidden="true">↗</span></a>')
-    doi = (f'<span class="doi">DOI: <a href="{html.escape(link, quote=True)}" target="_blank" '
+                  f'rel="noopener" aria-label="{label}">{"Read chapter" if e.get("type") == "Book chapter" else "Read article"} <span aria-hidden="true">↗</span></a>')
+    doi_label = html.escape(e.get("doi_label", "DOI"))
+    doi = (f'<span class="doi">{doi_label}: <a href="{html.escape(link, quote=True)}" target="_blank" '
            f'rel="noopener">{html.escape(e["doi"])}</a></span>') if e.get("doi") else ""
     return (f'<article class="entry publication" data-type="{html.escape(topics, quote=True)}">{ICON}'
             f'<div><h3>{html.escape(e["title"])}</h3><p class="cite">{citation(e)}</p>{summary}'
