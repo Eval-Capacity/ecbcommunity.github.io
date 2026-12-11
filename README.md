@@ -13,6 +13,8 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `resources.html` | Resources & Networks |
 | `networks.html` | Networks & Centres directory |
 | `toolkits.html` | Toolkits & Guides |
+| `frameworks.html` | Frameworks & Checklists |
+| `assessment.html` | Capacity Assessment Tools |
 | `literature.html` | Academic Literature |
 | `events.html` | Events & Announcements |
 | `involved.html` | Get Involved |
@@ -20,8 +22,8 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `js/app.js` | Mobile menu and collection filters (an entry can carry several topics, separated by `|` in `data-type`) |
 | `data/literature.json` | Academic Literature entries (edit this, then run the build script) |
 | `scripts/build_literature.py` | Writes the literature entries into `literature.html` |
-| `data/toolkits.json` | Toolkits & Guides entries (edit this, then run the build script) |
-| `scripts/build_toolkits.py` | Writes the toolkit entries into `toolkits.html` |
+| `data/tools.json` | Entries for Toolkits & Guides, Frameworks & Checklists and Capacity Assessment Tools (edit this, then run the build script) |
+| `scripts/build_tools.py` | Writes those entries into `toolkits.html`, `frameworks.html` and `assessment.html` |
 | `data/events.json` | Upcoming events (edit this, then run the build script) |
 | `data/announcements.json` | Announcements (edit this, then run the events build script) |
 | `scripts/build_events.py` | Writes the events and announcements into `events.html` |
@@ -34,9 +36,17 @@ The site is a working draft. Several sections still hold placeholder entries awa
 
 Add an entry to `data/literature.json`, then run `python3 scripts/build_literature.py` from the repository root and commit both files. Entries are sorted by year (newest first), then by first author. Topics must match the filter buttons on `literature.html`.
 
-## Adding toolkits and guides
+## Adding toolkits, frameworks and assessment tools
 
-Add an entry to `data/toolkits.json`, then run `python3 scripts/build_toolkits.py` from the repository root and commit both files. The `kind` field must match one of the filter buttons on `toolkits.html`.
+All three practical tools pages share one file, `data/tools.json`. Each entry has a `pages` field that says which page or pages it appears on and its filter categories on each, for example `"pages": {"frameworks": ["Checklists"], "assessment": ["Organizational"]}`.
+
+| Page key | Page | Filter categories |
+| --- | --- | --- |
+| `toolkits` | Toolkits & Guides | Toolkits, Guides, Templates, Resource Collections |
+| `frameworks` | Frameworks & Checklists | Frameworks, Models, Checklists |
+| `assessment` | Capacity Assessment Tools | Individual, Organizational, System |
+
+Optional fields `instrument`, `type`, `language`, `format` and `access` fill the grey line under each citation. Run `python3 scripts/build_tools.py` from the repository root and commit the JSON file and the pages. The script stops and lists any entry whose page or category does not match.
 
 ## Adding events
 
