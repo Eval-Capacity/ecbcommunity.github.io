@@ -1,13 +1,20 @@
 [
   {
     "title": "Checklist for Building Organizational Evaluation Capacity",
-    "authors": ["Volkov, B. B.", "King, J. A."],
+    "authors": [
+      "Volkov, B. B.",
+      "King, J. A."
+    ],
     "year": 2007,
     "publisher": "The Evaluation Center, Western Michigan University (Evaluation Checklist Project)",
     "format": "PDF",
     "language": "English",
     "url": "https://wmich.edu/sites/default/files/attachments/u350/2018/eval-cap-bldg-volkov%26king.pdf",
-    "pages": {"frameworks": ["Checklists"]}
+    "pages": {
+      "frameworks": [
+        "Checklists"
+      ]
+    }
   },
   {
     "title": "Evaluation Checklists",
@@ -17,18 +24,32 @@
     "format": "Website",
     "language": "English",
     "url": "https://wmich.edu/evaluation/checklists",
-    "pages": {"frameworks": ["Checklists"], "toolkits": ["Resource Collections"]}
+    "pages": {
+      "frameworks": [
+        "Checklists"
+      ],
+      "toolkits": [
+        "Resource Collections"
+      ]
+    }
   },
   {
     "title": "A Multidisciplinary Model of Evaluation Capacity Building",
-    "authors": ["Preskill, H.", "Boyle, S."],
+    "authors": [
+      "Preskill, H.",
+      "Boyle, S."
+    ],
     "year": 2008,
     "publisher": "American Journal of Evaluation",
     "format": "Journal article",
     "access": "Subscription",
     "language": "English",
     "url": "https://doi.org/10.1177/1098214008324182",
-    "pages": {"frameworks": ["Models"]}
+    "pages": {
+      "frameworks": [
+        "Models"
+      ]
+    }
   },
   {
     "title": "Evaluation competencies",
@@ -38,7 +59,11 @@
     "format": "Web page",
     "language": "English and French",
     "url": "https://www.canada.ca/en/treasury-board-secretariat/services/audit-evaluation/evaluation-government-canada/evaluation-competencies.html",
-    "pages": {"frameworks": ["Frameworks"]}
+    "pages": {
+      "frameworks": [
+        "Frameworks"
+      ]
+    }
   },
   {
     "title": "Recommendation of the Council on Public Policy Evaluation",
@@ -48,7 +73,11 @@
     "format": "Web page",
     "language": "English and French",
     "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0478",
-    "pages": {"frameworks": ["Frameworks"]}
+    "pages": {
+      "frameworks": [
+        "Frameworks"
+      ]
+    }
   },
   {
     "title": "Evidence Capacity in Organizations: A Literature-Informed Framework",
@@ -58,110 +87,200 @@
     "format": "Report",
     "language": "English",
     "url": "https://acf.gov/opre/report/evidence-capacity-organizations-literature-informed-framework",
-    "pages": {"frameworks": ["Frameworks"], "assessment": ["Organizational"]},
+    "pages": {
+      "frameworks": [
+        "Frameworks"
+      ],
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Framework for discussion-based assessment"
   },
   {
     "title": "Design and Validation of an Evaluation Checklist for Organizational Readiness for Evaluation Capacity Development",
-    "authors": ["Walker-Egea, C. F."],
+    "authors": [
+      "Walker-Egea, C. F."
+    ],
     "year": 2014,
     "publisher": "University of South Florida (doctoral dissertation)",
     "format": "Dissertation",
     "access": "Open access",
     "language": "English",
     "url": "https://scholarcommons.usf.edu/etd/5399",
-    "pages": {"frameworks": ["Checklists"], "assessment": ["Organizational"]},
+    "pages": {
+      "frameworks": [
+        "Checklists"
+      ],
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "instrument": "ORECD checklist",
     "type": "Readiness checklist"
   },
   {
     "title": "Understanding and Measuring Evaluation Capacity: A Model and Instrument Validation Study",
-    "authors": ["Taylor-Ritzler, T.", "Suarez-Balcazar, Y.", "Garcia-Iriarte, E.", "Henry, D. B.", "Balcazar, F. E."],
+    "authors": [
+      "Taylor-Ritzler, T.",
+      "Suarez-Balcazar, Y.",
+      "Garcia-Iriarte, E.",
+      "Henry, D. B.",
+      "Balcazar, F. E."
+    ],
     "year": 2013,
     "publisher": "American Journal of Evaluation",
     "format": "Journal article",
     "access": "Open copy in Trinity College Dublin repository",
     "language": "English",
     "url": "https://www.tara.tcd.ie/items/e270f9c5-e2c9-4ae4-84a7-88672b0e0724/full",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "instrument": "Evaluation Capacity Assessment Instrument (ECAI)",
     "type": "Validated instrument"
   },
   {
     "title": "Measuring Organizational Evaluation Capacity in the Canadian Federal Government",
-    "authors": ["Bourgeois, I.", "Toews, E.", "Whynot, J.", "Lamarche, M. K."],
+    "authors": [
+      "Bourgeois, I.",
+      "Toews, E.",
+      "Whynot, J.",
+      "Lamarche, M. K."
+    ],
     "year": 2013,
     "publisher": "Canadian Journal of Program Evaluation",
     "format": "Journal article",
     "access": "Open access",
     "language": "English",
     "url": "https://doi.org/10.3138/cjpe.28.001",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "instrument": "Organizational evaluation capacity self-assessment instrument",
     "type": "Self-assessment instrument"
   },
   {
     "title": "Validation of the Evaluation Capacity in Organizations Questionnaire",
-    "authors": ["Gagnon, F.", "Aubry, T.", "Cousins, J. B.", "Goh, S. C.", "Elliott, C."],
+    "authors": [
+      "Gagnon, F.",
+      "Aubry, T.",
+      "Cousins, J. B.",
+      "Goh, S. C.",
+      "Elliott, C."
+    ],
     "year": 2018,
     "publisher": "Evaluation and Program Planning",
     "format": "Journal article",
     "access": "Subscription",
     "language": "English",
     "url": "https://doi.org/10.1016/j.evalprogplan.2018.01.002",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "instrument": "Evaluation Capacity in Organizations Questionnaire (ECOQ)",
     "type": "Validated instrument"
   },
   {
     "title": "Validation du questionnaire sur la capacité évaluative des organisations et ses déterminants (QCEOD)",
-    "authors": ["Royer, F.", "Bélanger, J.", "Janosz, M.", "Pascal, S."],
+    "authors": [
+      "Royer, F.",
+      "Bélanger, J.",
+      "Janosz, M.",
+      "Pascal, S."
+    ],
     "year": 2023,
     "publisher": "Canadian Journal of Program Evaluation",
     "format": "Journal article",
     "access": "Open access",
     "language": "French",
     "url": "https://doi.org/10.3138/cjpe.73451",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "instrument": "QCEOD",
     "type": "Validated instrument"
   },
   {
     "title": "Toward an Evidence-Based Approach to Building Evaluation Capacity",
-    "authors": ["El Hassar, B.", "Poth, C.", "Gokiert, R.", "Bulut, O."],
+    "authors": [
+      "El Hassar, B.",
+      "Poth, C.",
+      "Gokiert, R.",
+      "Bulut, O."
+    ],
     "year": 2021,
     "publisher": "Canadian Journal of Program Evaluation",
     "format": "Journal article",
     "access": "Open access",
     "language": "English",
     "url": "https://doi.org/10.3138/cjpe.69191",
-    "pages": {"assessment": ["Individual", "Organizational"]},
+    "pages": {
+      "assessment": [
+        "Individual",
+        "Organizational"
+      ]
+    },
     "instrument": "Evaluation Capacity Needs Assessment (ECNA)",
     "type": "Validated instrument"
   },
   {
     "title": "Validating the Evaluation Capacity Scale Among Practitioners in Non-Governmental Organizations",
-    "authors": ["Ngai, S. S.", "Cheung, C.", "Li, Y.", "Zhao, L.", "Wang, L.", "Jiang, S.", "Tang, H.", "Yu, E. N."],
+    "authors": [
+      "Ngai, S. S.",
+      "Cheung, C.",
+      "Li, Y.",
+      "Zhao, L.",
+      "Wang, L.",
+      "Jiang, S.",
+      "Tang, H.",
+      "Yu, E. N."
+    ],
     "year": 2022,
     "publisher": "Frontiers in Psychology",
     "format": "Journal article",
     "access": "Open access",
     "language": "English",
     "url": "https://doi.org/10.3389/fpsyg.2022.1082313",
-    "pages": {"assessment": ["Individual"]},
+    "pages": {
+      "assessment": [
+        "Individual"
+      ]
+    },
     "instrument": "Evaluation Capacity Scale (ECS)",
     "type": "Validated instrument"
   },
   {
     "title": "Understanding the Factors That Influence Health Promotion Evaluation: The Development and Validation of the Evaluation Practice Analysis Survey",
-    "authors": ["Schwarzman, J.", "Bauman, A.", "Gabbe, B. J.", "Rissel, C.", "Shilton, T.", "Smith, B. J."],
+    "authors": [
+      "Schwarzman, J.",
+      "Bauman, A.",
+      "Gabbe, B. J.",
+      "Rissel, C.",
+      "Shilton, T.",
+      "Smith, B. J."
+    ],
     "year": 2019,
     "publisher": "Evaluation and Program Planning",
     "format": "Journal article",
     "access": "Subscription",
     "language": "English",
     "url": "https://doi.org/10.1016/j.evalprogplan.2019.03.002",
-    "pages": {"assessment": ["Individual", "Organizational", "System"]},
+    "pages": {
+      "assessment": [
+        "Individual",
+        "Organizational",
+        "System"
+      ]
+    },
     "instrument": "Evaluation Practice Analysis Survey (EPAS)",
     "type": "Validated instrument"
   },
@@ -174,31 +293,48 @@
     "access": "Free",
     "language": "English",
     "url": "https://youthrex.com/wp-content/uploads/2025/07/Evaluation-Capacity-Diagnostic-Tool.pdf",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Diagnostic tool"
   },
   {
     "title": "Readiness for Organizational Learning and Evaluation Instrument (ROLE)",
-    "authors": ["Preskill, H.", "Torres, R. T."],
+    "authors": [
+      "Preskill, H.",
+      "Torres, R. T."
+    ],
     "year": 2000,
     "publisher": "FSG",
     "format": "PDF",
     "access": "Free",
     "language": "English",
     "url": "https://www.fsg.org/resource/readiness-organizational-learning-and-evaluation-instrument-role/",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Readiness survey"
   },
   {
     "title": "Research and Evaluation Capacity: Self-Assessment Tool and Discussion Guide for CCDF Lead Agencies",
-    "authors": ["Rohacek, M. H."],
+    "authors": [
+      "Rohacek, M. H."
+    ],
     "year": 2017,
     "publisher": "Urban Institute",
     "format": "PDF",
     "access": "Free",
     "language": "English",
     "url": "https://www.urban.org/research/publication/research-and-evaluation-capacity-self-assessment-tool-and-discussion-guide-ccdf-lead-agencies",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Self-assessment tool"
   },
   {
@@ -210,7 +346,11 @@
     "access": "Free",
     "language": "English",
     "url": "https://thehub.swa.govt.nz/assets/Uploads/Evaluation-Capacity-technical-report.pdf",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Assessment tool and process"
   },
   {
@@ -222,19 +362,31 @@
     "access": "Free",
     "language": "English",
     "url": "https://www.cdc.gov/evaluation/tools/self_assessment/EvaluatorSelfAssessment.pdf",
-    "pages": {"assessment": ["Individual"]},
+    "pages": {
+      "assessment": [
+        "Individual"
+      ]
+    },
     "type": "Self-assessment tool"
   },
   {
     "title": "Refining and Measuring the Construct of Evaluative Thinking: An Exploratory Factor Analysis of the Evaluative Thinking Inventory",
-    "authors": ["McIntosh, J. S.", "Buckley, J.", "Archibald, T."],
+    "authors": [
+      "McIntosh, J. S.",
+      "Buckley, J.",
+      "Archibald, T."
+    ],
     "year": 2020,
     "publisher": "Journal of MultiDisciplinary Evaluation",
     "format": "Journal article",
     "access": "Open access",
     "language": "English",
     "url": "https://doi.org/10.56645/jmde.v16i34.591",
-    "pages": {"assessment": ["Individual"]},
+    "pages": {
+      "assessment": [
+        "Individual"
+      ]
+    },
     "instrument": "Evaluative Thinking Inventory",
     "type": "Instrument"
   },
@@ -247,7 +399,11 @@
     "access": "Free",
     "language": "English",
     "url": "https://www.globalevaluationinitiative.org/mesa",
-    "pages": {"assessment": ["System"]},
+    "pages": {
+      "assessment": [
+        "System"
+      ]
+    },
     "type": "National diagnostic"
   },
   {
@@ -259,7 +415,14 @@
     "access": "Free",
     "language": "English",
     "url": "https://www.oecd.org/en/publications/implementation-toolkit-for-the-oecd-recommendation-on-public-policy-evaluation_77faa4fe-en.html",
-    "pages": {"assessment": ["System"], "toolkits": ["Toolkits"]},
+    "pages": {
+      "assessment": [
+        "System"
+      ],
+      "toolkits": [
+        "Toolkits"
+      ]
+    },
     "type": "Self-assessment tool and rubrics (Annex B)"
   },
   {
@@ -271,7 +434,11 @@
     "access": "Free",
     "language": "English",
     "url": "https://evaluation.treasury.gov.au/maturity-model-assessment-tool",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Maturity model"
   },
   {
@@ -283,31 +450,51 @@
     "access": "Free",
     "language": "English",
     "url": "https://www.industry.gov.au/publications/evaluation-strategy-2024-2028/evaluation-maturity-matrix",
-    "pages": {"assessment": ["Organizational"]},
+    "pages": {
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Maturity matrix"
   },
   {
     "title": "Evaluation Capacity Development: A Diagnostic Guide and Action Framework",
-    "authors": ["Mackay, K."],
+    "authors": [
+      "Mackay, K."
+    ],
     "year": 1999,
     "publisher": "World Bank Operations Evaluation Department",
     "format": "PDF",
     "access": "Free",
     "language": "English",
     "url": "https://documents1.worldbank.org/curated/en/807321468765312873/016824232_200309275053013/additional/A-diagnostic-guide-and-action-framework.pdf",
-    "pages": {"assessment": ["System"]},
+    "pages": {
+      "assessment": [
+        "System"
+      ]
+    },
     "type": "National diagnostic guide"
   },
   {
     "title": "Framework and Toolkit to Strengthen Evaluation Capacity",
-    "authors": ["Watson-Grant, S.", "Hart, L."],
+    "authors": [
+      "Watson-Grant, S.",
+      "Hart, L."
+    ],
     "year": 2018,
     "publisher": "MEASURE Evaluation",
     "format": "PDF",
     "access": "Free",
     "language": "English",
     "url": "https://www.data4impactproject.org/publications/framework-and-toolkit-to-strengthen-evaluation-capacity/",
-    "pages": {"toolkits": ["Toolkits"], "assessment": ["Organizational"]},
+    "pages": {
+      "toolkits": [
+        "Toolkits"
+      ],
+      "assessment": [
+        "Organizational"
+      ]
+    },
     "type": "Assessment framework and matrix"
   },
   {
@@ -318,7 +505,11 @@
     "format": "PDF",
     "language": "English",
     "url": "https://hewlett.org/wp-content/uploads/2017/11/A-Guide-to-Using-OCA-Tools.pdf",
-    "pages": {"toolkits": ["Guides"]}
+    "pages": {
+      "toolkits": [
+        "Guides"
+      ]
+    }
   },
   {
     "title": "Research and Evaluation Capacity Building: A Resource Guide for Child Care and Development Fund Lead Agencies (Revised 2019)",
@@ -328,7 +519,11 @@
     "format": "PDF",
     "language": "English",
     "url": "https://acf.gov/opre/report/research-and-evaluation-capacity-building-resource-guide-child-care-and-development",
-    "pages": {"toolkits": ["Resource Collections"]}
+    "pages": {
+      "toolkits": [
+        "Resource Collections"
+      ]
+    }
   },
   {
     "title": "National Evaluation Capacity Development: Practical Tips on How to Strengthen National Evaluation Systems",
@@ -338,7 +533,11 @@
     "format": "PDF",
     "language": "English",
     "url": "https://www.unevaluation.org/node/1016",
-    "pages": {"toolkits": ["Guides"]}
+    "pages": {
+      "toolkits": [
+        "Guides"
+      ]
+    }
   },
   {
     "title": "Commonwealth Evaluation Toolkit",
@@ -348,6 +547,25 @@
     "format": "Website",
     "language": "English",
     "url": "https://evaluation.treasury.gov.au/toolkit/commonwealth-evaluation-toolkit",
-    "pages": {"toolkits": ["Toolkits"]}
+    "pages": {
+      "toolkits": [
+        "Toolkits"
+      ]
+    }
+  },
+  {
+    "title": "ETF Evaluation Academy 2.0 Resources",
+    "authors": [],
+    "year": 2025,
+    "publisher": "Evaluation Task Force (Cabinet Office and HM Treasury)",
+    "format": "10 PDF training modules",
+    "access": "Free (Open Government Licence)",
+    "language": "English",
+    "url": "https://www.gov.uk/government/publications/etf-evaluation-academy-20-resources",
+    "pages": {
+      "toolkits": [
+        "Toolkits"
+      ]
+    }
   }
 ]
