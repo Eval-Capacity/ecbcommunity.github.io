@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Annual Learning Event 2027",
+    "host": "Canadian Evaluation Society, National Capital Chapter",
+    "kind": "Learning event",
+    "start": "2027-02-17",
+    "end": "2027-02-17",
+    "when": "Wednesday, February 17, 2027",
+    "where": "University of Ottawa, Ottawa",
+    "theme": "Maintaining Your Edge: Keeping Pace with Change",
+    "url": "https://www.ncc.evaluationcanada.ca/annual-learning-event"
+  },
+  {
+    "title": "Canadian Evaluation Society 2027 National Conference (C2027)",
+    "host": "Canadian Evaluation Society",
+    "kind": "Conference",
+    "start": "2027-05-02",
+    "end": "2027-05-05",
+    "when": "May 2–5, 2027",
+    "where": "Delta Hotels Ottawa City Centre, Ottawa",
+    "url": "https://evaluationcanada.ca/conference"
+  }
+]

@@ -22,6 +22,8 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `scripts/build_literature.py` | Writes the literature entries into `literature.html` |
 | `data/toolkits.json` | Toolkits & Guides entries (edit this, then run the build script) |
 | `scripts/build_toolkits.py` | Writes the toolkit entries into `toolkits.html` |
+| `data/events.json` | Upcoming events (edit this, then run the build script) |
+| `scripts/build_events.py` | Writes the events into `events.html` |
 | `images/` | Brand mark and page illustrations |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
@@ -34,3 +36,7 @@ Add an entry to `data/literature.json`, then run `python3 scripts/build_literatu
 ## Adding toolkits and guides
 
 Add an entry to `data/toolkits.json`, then run `python3 scripts/build_toolkits.py` from the repository root and commit both files. The `kind` field must match one of the filter buttons on `toolkits.html`.
+
+## Adding events
+
+Add an event to `data/events.json`, then run `python3 scripts/build_events.py` from the repository root and commit both files. Events are listed soonest first, and each one is hidden automatically once its `end` date has passed.
