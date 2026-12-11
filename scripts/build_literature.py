@@ -35,7 +35,7 @@ def citation(e):
         if e.get("issue"):
             parts += f'({e["issue"]})'
     if e.get("pages"):
-        parts += f', {e["pages"]}'
+        parts += f', <span class="nw">{e["pages"]}</span>'
     return parts + "."
 
 
