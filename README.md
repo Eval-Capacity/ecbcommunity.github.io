@@ -17,8 +17,14 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `events.html` | Events & Insights |
 | `involved.html` | Get Involved |
 | `css/style.css` | Shared styles |
-| `js/app.js` | Mobile menu and collection filters |
+| `js/app.js` | Mobile menu and collection filters (an entry can carry several topics, separated by `|` in `data-type`) |
+| `data/literature.json` | Academic Literature entries (edit this, then run the build script) |
+| `scripts/build_literature.py` | Writes the literature entries into `literature.html` |
 | `images/` | Brand mark and page illustrations |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 The site is a working draft. Several sections still hold placeholder entries awaiting review.
+
+## Adding academic literature
+
+Add an entry to `data/literature.json`, then run `python3 scripts/build_literature.py` from the repository root and commit both files. Entries are sorted by year (newest first), then by first author. Topics must match the filter buttons on `literature.html`.
