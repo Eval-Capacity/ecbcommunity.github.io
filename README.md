@@ -14,7 +14,7 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `networks.html` | Networks & Centres directory |
 | `toolkits.html` | Toolkits & Guides |
 | `literature.html` | Academic Literature |
-| `events.html` | Events & Insights |
+| `events.html` | Events & Announcements |
 | `involved.html` | Get Involved |
 | `css/style.css` | Shared styles |
 | `js/app.js` | Mobile menu and collection filters (an entry can carry several topics, separated by `|` in `data-type`) |
@@ -23,7 +23,8 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `data/toolkits.json` | Toolkits & Guides entries (edit this, then run the build script) |
 | `scripts/build_toolkits.py` | Writes the toolkit entries into `toolkits.html` |
 | `data/events.json` | Upcoming events (edit this, then run the build script) |
-| `scripts/build_events.py` | Writes the events into `events.html` |
+| `data/announcements.json` | Announcements (edit this, then run the events build script) |
+| `scripts/build_events.py` | Writes the events and announcements into `events.html` |
 | `images/` | Brand mark and page illustrations |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
@@ -40,3 +41,7 @@ Add an entry to `data/toolkits.json`, then run `python3 scripts/build_toolkits.p
 ## Adding events
 
 Add an event to `data/events.json`, then run `python3 scripts/build_events.py` from the repository root and commit both files. Events are listed soonest first, and each one is hidden automatically once its `end` date has passed.
+
+## Adding announcements
+
+Add an announcement to `data/announcements.json` with `title`, `posted` and `text` (and optionally `url`, `link_text` and `expires`), then run `python3 scripts/build_events.py`. The Announcements section appears only when there is at least one announcement that has not expired.
