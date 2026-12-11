@@ -1,0 +1,47 @@
+ECB COMMUNITY OF INTEREST — EXPORT VALIDATION
+
+Source: existing published Site, version 1.
+Source commit: 7112ae2597b4051033519c75d98a691b9cd87196
+
+PASS: 8 HTML pages included, with index.html at the package root.
+PASS: All page filenames are lowercase and contain no spaces.
+PASS: All HTML asset and navigation references are relative.
+PASS: 119 HTML references resolve: 87 internal links and 32 asset references.
+PASS: Every referenced HTML fragment anchor exists.
+PASS: Every linked collection filter corresponds to a supported filter value.
+PASS: Every page includes a title, meta description, charset, and mobile viewport.
+PASS: No duplicate HTML id attributes detected.
+PASS: Original page bytes match after reversing the asset-path substitutions.
+PASS: CSS, JavaScript, and the three SVG files are byte-identical to the originals.
+PASS: All three SVGs parse as complete XML documents.
+PASS: JavaScript syntax checked with node --check.
+PASS: No CSS URL dependencies or external HTML asset references.
+PASS: No forms, embedded service frames, or scripted network requests found.
+PASS: Homepage blocks.svg rasterized successfully at 760 x 430 for inspection.
+PASS: Browser preview loaded Home, Resources & Networks, Toolkits & Guides,
+      and Academic Literature; tested navigation and collection filters.
+PASS: Toolkit query filter selected one Checklist entry; All restored six.
+PASS: Literature query filter selected one Policy & Practice entry;
+      All restored five.
+
+KNOWN BROWSER PREVIEW ISSUE
+The homepage blocks.svg did not render in the managed browser preview.
+Opening that asset directly reported: "Unexpected end of stream".
+The exact original file is complete and valid XML and rendered successfully
+in a separate local SVG rasterization check. The cause of the preview error
+was not established. Preserve the included SVG and check the extracted
+homepage locally and on GitHub Pages before announcing launch.
+
+VERIFICATION LIMITS
+No phone-viewport rendering check was performed. Existing responsive CSS,
+mobile menu code, and viewport metadata are preserved. GitHub deployment,
+DNS, HTTPS, and the final custom-domain URL have not been tested because
+this task produces an upload package, not a live GitHub deployment.
+
+CONTENT REVIEW
+Existing resource placeholders, empty directories, unconfirmed event formats,
+missing leadership/contact details, unavailable registration/submission, and
+pending French content remain unchanged. See README.md for the full checklist.
+No CNAME file is included, as requested; README.md explains how to add it later.
+
+ZIP integrity and packaged file checksums are verified when the archive is built.
