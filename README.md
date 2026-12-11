@@ -16,6 +16,7 @@ The site is plain HTML, CSS and JavaScript, with no build step. Changes committe
 | `frameworks.html` | Frameworks & Checklists |
 | `assessment.html` | Capacity Assessment Tools |
 | `literature.html` | Academic Literature |
+| `reports.html` | Reports |
 | `events.html` | Events & Announcements |
 | `involved.html` | Get Involved |
 | `css/style.css` | Shared styles |
@@ -55,3 +56,7 @@ Add an event to `data/events.json`, then run `python3 scripts/build_events.py` f
 ## Adding announcements
 
 Add an announcement to `data/announcements.json` with `title`, `posted` and `text` (and optionally `url`, `link_text` and `expires`), then run `python3 scripts/build_events.py`. The Announcements section appears only when there is at least one announcement that has not expired.
+
+## Adding reports
+
+Add a report to `data/reports.json`, then run `python3 scripts/build_reports.py` from the repository root and commit both files. Topics must match the filter buttons on `reports.html`.
