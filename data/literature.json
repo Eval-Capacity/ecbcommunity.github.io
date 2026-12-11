@@ -1,7 +1,13 @@
 [
   {
     "title": "Laying a Solid Foundation for the Next Generation of Evaluation Capacity Building: Findings from an Integrative Review",
-    "authors": ["Bourgeois, I.", "Lemire, S. T.", "Fierro, L. A.", "Castleman, A. M.", "Cho, M."],
+    "authors": [
+      "Bourgeois, I.",
+      "Lemire, S. T.",
+      "Fierro, L. A.",
+      "Castleman, A. M.",
+      "Cho, M."
+    ],
     "year": 2023,
     "type": "Journal article",
     "source": "American Journal of Evaluation",
@@ -10,7 +16,8 @@
     "pages": "29–49",
     "doi": "10.1177/10982140221106991",
     "language": "English",
-    "topics": ["Evaluation Capacity Building"],
-    "summary": "Reviews two decades of ECB articles in eight evaluation journals (2000 to 2019), mapping how capacity building has been practised and studied and setting out directions for future practice and research."
+    "topics": [
+      "Evaluation Capacity Building"
+    ]
   }
 ]
