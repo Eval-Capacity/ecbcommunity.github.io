@@ -27,9 +27,6 @@
     "pages": {
       "frameworks": [
         "Checklists"
-      ],
-      "toolkits": [
-        "Resource Collections"
       ]
     }
   },
